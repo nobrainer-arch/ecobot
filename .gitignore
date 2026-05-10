@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.log
+.DS_Store
+.vscode/
+.idea/
+shatterchat/
+local_render.py
+railway_local.py
+d.py
+t.py
+db_migrate.py
